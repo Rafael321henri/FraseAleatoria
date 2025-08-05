@@ -1,0 +1,14 @@
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\bin\Debug\FraseAleatoria.exe.config
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\bin\Debug\FraseAleatoria.exe
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\bin\Debug\FraseAleatoria.pdb
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\bin\Debug\Newtonsoft.Json.dll
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\bin\Debug\Newtonsoft.Json.xml
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.csproj.AssemblyReference.cache
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.Form1.resources
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.Properties.Resources.resources
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.csproj.GenerateResource.cache
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.csproj.CoreCompileInputs.cache
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAle.A36981AB.Up2Date
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.exe
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.pdb
+C:\Users\henri\source\repos\FraseAleatoria\FraseAleatoria\obj\Debug\FraseAleatoria.exe.config
